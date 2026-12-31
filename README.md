@@ -6,7 +6,7 @@
 
 Sistema simples de gerenciamento de tarefas desenvolvido com Laravel para fins de estudo e demonstração no GitHub.
 
-Repositório: [bitguardian/tarefas-laravel](https://github.com/bitguardian/tarefas-laravel)
+Repositório: [bruno-moura24/tarefas-laravel](https://github.com/bruno-moura24/tarefas-laravel)
 
 ---
 
@@ -37,7 +37,7 @@ Repositório: [bitguardian/tarefas-laravel](https://github.com/bitguardian/taref
 
 ```bash
 # Clone o repositório
-git clone https://github.com/bitguardian/tarefas-laravel.git
+git clone https://github.com/bruno-moura24/tarefas-laravel.git
 
 # Acesse a pasta
 cd tarefas-laravel
@@ -91,4 +91,4 @@ Este projeto está licenciado sob a [MIT License](LICENSE).
 ## 🧑‍💻 Autor
 
 Feito com 💻 por **Bruno Moura**  
-[🔗 GitHub](https://github.com/bitguardian) • [📧 analisedigital@pm.me](mailto:analisedigital@pm.me)
+[🔗 GitHub](https://github.com/bruno-moura24) • [📧 analisedigital@pm.me](mailto:analisedigital@pm.me)
